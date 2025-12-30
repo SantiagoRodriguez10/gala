@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  /* === 🎨 Colores === */
+  --color-primary: #e91e63;
+  --color-secondary: #8e24aa;
+  --color-accent: #ff4081;
+  --color-neutral-dark: #1f1f1f;
+  --color-neutral-light: #f5f5f5;
+  --color-neutral-mid: #eeeeee;
+
+  /* === 🔤 Tipografía === */
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Work Sans", sans-serif;
+}
+
+/* === 🧱 Estilos globales === */
+body {
+  @apply font-body text-neutral-dark bg-white;
+}
+
+/* Contenedor general */
+.container {
+  @apply max-w-6xl mx-auto px-4;
+}
+
+/* Transiciones suaves por defecto */
+a,
+button {
+  @apply transition duration-200;
+}
+html {
+  scroll-behavior: smooth;
+}
